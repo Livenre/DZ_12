@@ -13,7 +13,7 @@ namespace StudentMetaFramework.Core.Validation
 
         public MaxWeightAttribute(double max)
         {
-            if (max < 0) throw new ArgumentOutOfRangeException(nameof(max));
+            if (max <= 0) throw new ArgumentOutOfRangeException(nameof(max));
             Min = 0;
             Max = max;
         }
