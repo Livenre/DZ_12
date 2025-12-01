@@ -27,7 +27,7 @@ namespace StudentMetaFramework.Core.Validation
                 var number = Convert.ToDouble(value);
                 if (number < Min || number > Max)
                 {
-                    return $"{propertyName}: вага має знаходитись у діапозоні {Min} - {Max}.";
+                    return $"{propertyName}: вага має бути до {Max} кг.";
                 }
             }
             catch
